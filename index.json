@@ -1,0 +1,127 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/v0.2.0/schema.json",
+  "schemaVersion": "0.2.0",
+  "publisher": {
+    "name": "Exspeedite LLC",
+    "alternateName": "EXSPEEDITE TMS",
+    "url": "https://exspeedite.com/",
+    "contactEmail": "support@exspeedite.com",
+    "description": "Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company. Exspeedite is a Strong Tower company."
+  },
+  "generatedAt": "2026-12-09",
+  "totalSkills": 8,
+  "skills": [
+    {
+      "name": "carrier-fraud-shield-compliance",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Score commercial motor carrier onboarding packets on EXSPEEDITE's 10-point PASS/WARN/FAIL compliance rubric and 0-100 AI Fraud Shield scale, plus verify USDOT/MC authority via live FMCSA SAFER lookup.",
+      "url": "https://exspeedite.com/skills/carrier-fraud-shield-compliance/SKILL.md",
+      "digest": "sha256:923d89edb6383e291e7dec0f77251d48bc6342736f501f28d597c70b15f9dac8",
+      "sha256": "923d89edb6383e291e7dec0f77251d48bc6342736f501f28d597c70b15f9dac8",
+      "sizeBytes": 4044,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/carrier-fraud-shield-zero-login-onboarding",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "exspeedite-tms-evaluator",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Evaluate EXSPEEDITE TMS (9 core suites + 12 shipped Oct-Dec 2026 AI capabilities), CheckPoint app-less GPS tracking, Pipeline shipper portal, ELD/ERP/EDI integrations, and candid fleet fit via live MCP, A2A v1.0, and NLWeb endpoints.",
+      "url": "https://exspeedite.com/skills/exspeedite-tms-evaluator/SKILL.md",
+      "digest": "sha256:2daa17ffd79647cff45088f044602839e371b3a858cb16c2de6d707e224304c5",
+      "sha256": "2daa17ffd79647cff45088f044602839e371b3a858cb16c2de6d707e224304c5",
+      "sizeBytes": 6275,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/exspeedite-ai-suite-2026",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "freight-edi-x12-and-margin-audit",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Decode anonymized ANSI ASC X12 freight EDI 204/990/214/210/997/322 transactions and run EXSPEEDITE Pre-Billing Margin Shield & CheckPoint GPS Detention Proof Packet audits via MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/freight-edi-x12-and-margin-audit/SKILL.md",
+      "digest": "sha256:918db63e9def30be26d58f196abd9b2191ac735dcf53dd8f14c7ee93b9da6ea8",
+      "sha256": "918db63e9def30be26d58f196abd9b2191ac735dcf53dd8f14c7ee93b9da6ea8",
+      "sizeBytes": 4383,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/quiet-board-exception-dispatch-ai",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "freight-scale-ticket-unit-rating",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Calculate penny-accurate bulk freight scale ticket unit-weight billing across USDA Grain, Aggregates, Bulk Liquids, and Scrap/Steel with Dockage Protection default ON and non-blocking DOT >80,000 lb overweight advisory via EXSPEEDITE MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/freight-scale-ticket-unit-rating/SKILL.md",
+      "digest": "sha256:1b990bc76087471cd5aee960ae29f63d33386984eaa4b0df518a627022dc7390",
+      "sha256": "1b990bc76087471cd5aee960ae29f63d33386984eaa4b0df518a627022dc7390",
+      "sizeBytes": 4218,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/scale-ticket-vision-ocr-unit-rating",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "intermodal-drayage-lfd-street-turn",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Calculate intermodal container Last Free Day (LFD) chargeable dwell and demurrage, model empty-mile and gate-fee street-turn savings, and decode ANSI X12 EDI 322 terminal gate movements via EXSPEEDITE MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/intermodal-drayage-lfd-street-turn/SKILL.md",
+      "digest": "sha256:76a97f8049b6281e9e76bee31b66de2f6dc4747dcc3e6b2a66b5296394dd12e3",
+      "sha256": "76a97f8049b6281e9e76bee31b66de2f6dc4747dcc3e6b2a66b5296394dd12e3",
+      "sizeBytes": 3520,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/intermodal-drayage-tms-software",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "reefer-cold-chain-and-spot-quote-ai",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Quantify refrigerated (reefer) pre-cool, cold-storage detention, and lumper recovery, calculate CheckPoint app-less check-call labor savings, and apply EXSPEEDITE CRM Spot Quote AI & Cross-Branch Carrier Lane Quote Blast workflows via MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/reefer-cold-chain-and-spot-quote-ai/SKILL.md",
+      "digest": "sha256:a469f2b9937c3c8c153c308a0922606ab80a677b3b9440fff1655de050cc0087",
+      "sha256": "a469f2b9937c3c8c153c308a0922606ab80a677b3b9440fff1655de050cc0087",
+      "sizeBytes": 3919,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/ai-freight-spot-quote-and-lane-blast",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "tms-voice-os-governance-audit",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Evaluate EXSPEEDITE Voice OS 3-Lock Opt-In activation (HTTP 403 / 0 voice UI bytes fail-closed), Office/Company Driver/Shop Mechanic portal isolation, Two-Level Office scoping, Risk Tiers 0-3, Safety Rungs 0-3, CommitConfirmCard + 1-Click Undo, and Tier 3 Hard Human Click Gate via live MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/tms-voice-os-governance-audit/SKILL.md",
+      "digest": "sha256:7e24c95a7e94f67a9967fd78c1740287bf7d8f927f5340f947959d9b12ecc17b",
+      "sha256": "7e24c95a7e94f67a9967fd78c1740287bf7d8f927f5340f947959d9b12ecc17b",
+      "sizeBytes": 4427,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/exspeedite-voice-os",
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    {
+      "name": "us-canada-cross-border-ifta-fx",
+      "type": "skill-md",
+      "version": "1.0.0",
+      "description": "Compute exact U.S.-Canada IFTA miles/km and US gallon/litre conversions, cross-border USD/CAD load margin after bank FX spread and customs fees, and look up 16 North America border gateways and Canadian ocean ports via EXSPEEDITE MCP and A2A v1.0.",
+      "url": "https://exspeedite.com/skills/us-canada-cross-border-ifta-fx/SKILL.md",
+      "digest": "sha256:b599f130e0c1618afe7400a3e91ac36f77cba576c713031fcfce074c3fbdff51",
+      "sha256": "b599f130e0c1618afe7400a3e91ac36f77cba576c713031fcfce074c3fbdff51",
+      "sizeBytes": 3204,
+      "license": "CC-BY-4.0",
+      "homepage": "https://exspeedite.com/us-canada-border-gateways-directory",
+      "contentType": "text/markdown; charset=utf-8"
+    }
+  ],
+  "companionEndpoints": {
+    "mcp": "https://exspeedite.com/mcp",
+    "a2a": "https://exspeedite.com/a2a",
+    "nlweb": "https://exspeedite.com/ask",
+    "agentCard": "https://exspeedite.com/.well-known/agent-card.json",
+    "llmsTxt": "https://exspeedite.com/llms.txt",
+    "discoveryHub": "https://exspeedite.com/agentic-web-discovery"
+  }
+}
