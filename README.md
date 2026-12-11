@@ -1,3 +1,5 @@
+![EXSPEEDITE Open Agent Skills](https://exspeedite.com/assets/brand-blast/github-banner-agent-skills-1280x640.png)
+
 # EXSPEEDITE Open Agent Skills (8 SHA-256 Verified Freight & TMS `SKILL.md` Bundles)
 
 [![Built by EXSPEEDITE](https://img.shields.io/badge/Built%20by-EXSPEEDITE%20(Since%202008)-0f172a.svg)](https://exspeedite.com)
